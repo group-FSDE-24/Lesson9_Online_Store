@@ -14,6 +14,7 @@ builder.Services.AddDbContext<AppDbContext>(
         )
 );
 
+
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
 
