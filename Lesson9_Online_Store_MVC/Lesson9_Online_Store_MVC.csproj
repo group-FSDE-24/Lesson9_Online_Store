@@ -29,4 +29,13 @@
     <ProjectReference Include="..\Lesson9_Online_Store_DataAccess\Lesson9_Online_Store_DataAccess.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Areas\Admin\Datas\" />
+    <Folder Include="Areas\Admin\Models\" />
+    <Folder Include="Areas\Seller\Controllers\" />
+    <Folder Include="Areas\Seller\Datas\" />
+    <Folder Include="Areas\Seller\Views\" />
+    <Folder Include="Areas\Seller\Models\" />
+  </ItemGroup>
+
 </Project>

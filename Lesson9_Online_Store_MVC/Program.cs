@@ -31,8 +31,23 @@ app.UseRouting();
 
 app.UseAuthorization();
 
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Admin}/{action=Dashboard}/{id?}");
+//app.MapControllerRoute(
+//    name: "default",
+//    pattern: "{controller=Admin}/{action=Dashboard}/{id?}");
+
+app.UseEndpoints(endpoints =>
+{
+    app.MapAreaControllerRoute(
+        name: "Admin",
+        areaName: "Admin",
+        pattern: "Admin/{controller=Home}/{action=Index}/{id?}"
+        );
+
+
+    app.MapControllerRoute(
+        name: "default",
+        pattern: "{controller=Admin}/{action=Dashboard}/{id?}");
+
+});
 
 app.Run();
